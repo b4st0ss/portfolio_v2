@@ -45,11 +45,15 @@
     "projects": {
       "getter": {
         "title": "GETTER",
-        "desc": "Platform for Software Requirements Gathering and Management"
+        "desc": "A platform for gathering and managing software requirements, connecting analysis, information organisation and web development."
       },
       "portfolio": {
         "title": "Portfolio",
-        "desc": "Personal Portfolio"
+        "desc": "My space on the web: an introduction, projects, education and a simple way to get in touch. Built with React and deployed on Vercel."
+      },
+      "nando": {
+        "title": "NandoApp",
+        "desc": "A personal management mobile application, currently in development, focused on a simple and practical everyday experience."
       }
     }
   },

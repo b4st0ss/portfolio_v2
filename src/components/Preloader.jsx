@@ -21,7 +21,7 @@ export default function Preloader({ isLoading }) {
                             viewBox="0 0 69 13"
                             fill="none"
                             xmlns="http://www.w3.org/2000/svg"
-                            className="w-72 sm:w-96 md:w-[460px] h-auto overflow-visible text-white drop-shadow-[0_0_20px_rgba(52,211,153,0.25)]"
+                            className="w-72 sm:w-96 md:w-[460px] h-auto overflow-visible text-white "
                         >
                             {signaturePaths.map((d, index) => (
                                 <motion.path

@@ -31,12 +31,12 @@
       "buzio": {
         "title": "Agrupamento de Escolas do Búzio",
         "role": "Ciências e Tecnologias",
-        "desc": "Foco em Matemática, Física e Química"
+        "desc": "Formação em Matemática, Física e Química."
       },
       "estgoh": {
         "title": "Universidade Politécnica de Coimbra - ESTGOH",
         "role": "Licenciatura em Engenharia Informática",
-        "desc": "Foco em sistemas distribuídos, algoritmos, gestão de bases de dados e métodos de engenharia de software."
+        "desc": "Sistemas distribuídos, algoritmos, bases de dados e engenharia de software."
       }
     },
     "certificates": {
@@ -45,11 +45,15 @@
     "projects": {
       "getter": {
         "title": "GETTER",
-        "desc": "Plataforma para Levantamento e Gestão de Requisitos de Software"
+        "desc": "Plataforma para levantamento e gestão de requisitos de software. Um projeto que liga análise, organização de informação e desenvolvimento web."
       },
       "portfolio": {
         "title": "Portfólio",
-        "desc": "Um portfólio pessoal"
+        "desc": "O meu espaço na web: apresentação pessoal, projetos, formação e uma forma simples de entrar em contacto. Desenvolvido em React e publicado na Vercel."
+      },
+      "nando": {
+        "title": "NandoApp",
+        "desc": "Uma aplicação mobile de gestão pessoal. Projeto em desenvolvimento, com foco numa experiência simples e prática para o dia a dia."
       }
     }
   },

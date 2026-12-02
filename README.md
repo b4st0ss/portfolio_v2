@@ -1,28 +1,38 @@
-# Diogo Bastos — Portfolio
+# Diogo Bastos — Portfolio v2
 
-Website pessoal e portfólio de projetos.
+A React implementation of the **Portfólio white** design in Figma.
 
-**Live Demo:** [diogorbbastos.com](https://www.diogorbbastos.com)
+## Run locally
 
----
+```bash
+npm install
+npm run dev
+```
 
-## 🛠️ Stack
+Open the Local URL printed by Vite.
 
-| Camada | Tecnologia |
-| :--- | :--- |
-| **Frontend** | React 18, Vite |
-| **Estilização** | Tailwind CSS |
-| **Internacionalização** | i18next, react-i18next |
-| **Deploy & Domínio** | Vercel, Squarespace |
+## Production build
 
----
+```bash
+npm run build
+npm run preview
+```
 
-## ⚡ Destaques & Funcionalidades
+## Features
 
-- **Design Minimalista & Responsivo:** Concebido com foco em espaço negativo, contraste tipográfico e adaptabilidade a qualquer ecrã.
-- **Transições Suaves sem Peso:**
-  - *Smooth Scrolling* nativo entre secções através de âncoras sem dependências externas.
-  - Carrossel horizontal em cada cartão de projeto acionado por *hover* com transição `cubic-bezier`.
-- **Formulário de Contacto Dinâmico:** Componente expansível com mudança de estado e envio formatado diretamente via `mailto:`.
-- **Suporte Multi-idioma:** Arquitetura com `react-i18next` estruturada em ficheiros JSON isolados.
-- **Deploy Contínuo:** Integrado com Vercel via GitHub para atualizações automáticas em cada *push*.
+- Blue hero with a transparent portrait and outlined typography over the image.
+- Education and a seamless certificate carousel, with pause controls and reduced-motion support.
+- Alternating project layouts, manual screenshot galleries and NandoApp's development status.
+- Contact panel with email links and the existing contact form.
+- Responsive navigation, keyboard controls and locally hosted fonts.
+
+## Structure
+
+- `src/App.jsx`: hero, navigation and page composition.
+- `src/components/ExperienceSection.jsx`: education and certificates.
+- `src/components/ProjectsSection.jsx` and `ProjectCard.jsx`: projects and galleries.
+- `src/components/ContactPanel.jsx` and `Contact.jsx`: contact panel and form.
+- `src/data/`: existing project, education and certificate data.
+- `src/assets/fonts/`: fonts and their OFL licenses.
+
+Built with React, Vite, Tailwind CSS and Framer Motion. The existing i18next resources and signature animation are retained.
