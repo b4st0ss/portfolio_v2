@@ -1,0 +1,78 @@
+{
+  "nav": {
+    "home": "Início",
+    "experience": "Experiência",
+    "projects": "Projetos",
+    "contact": "Contactar",
+    "downloadCV": "O meu CV",
+    "basedIn": "A viver em Portugal",
+    "locationHover": "Aveiro"
+  },
+  "hero": {
+    "title": "Desenvolvedor",
+    "titleBreak": "Full Stack",
+    "description": "Com uma Licenciatura em Engenharia Informática, desenvolvo soluções digitais robustas focadas no utilizador através de uma arquitetura limpa e código eficiente."
+  },
+  "tabs": {
+    "studies": "Estudos",
+    "work": "Trabalho",
+    "certificates": "Certificados"
+  },
+  "experience": {
+    "emptyMessage": "Neste momento disposto a estágio profissional."
+  },
+  "projects": {
+    "title": "Projetos",
+    "viewMore": "Ver Mais",
+    "discover": "Descobrir"
+  },
+  "data": {
+    "studies": {
+      "buzio": {
+        "title": "Agrupamento de Escolas do Búzio",
+        "role": "Ciências e Tecnologias",
+        "desc": "Foco em Matemática, Física e Química"
+      },
+      "estgoh": {
+        "title": "Universidade Politécnica de Coimbra - ESTGOH",
+        "role": "Licenciatura em Engenharia Informática",
+        "desc": "Foco em sistemas distribuídos, algoritmos, gestão de bases de dados e métodos de engenharia de software."
+      }
+    },
+    "certificates": {
+      "issuedBy": "Emitido por Cisco"
+    },
+    "projects": {
+      "getter": {
+        "title": "GETTER",
+        "desc": "Plataforma para Levantamento e Gestão de Requisitos de Software"
+      },
+      "portfolio": {
+        "title": "Portfólio",
+        "desc": "Um portfólio pessoal"
+      }
+    }
+  },
+  "contact": {
+    "title": "Contacta-me",
+    "descLine1": "Tens uma ideia em mente ou queres apenas dizer olá?",
+    "descLine2": "Preenche o formulário e envia-me uma mensagem diretamente.",
+    "closeForm": "Fechar formulário",
+    "form": {
+      "nameLabel": "01 Nome",
+      "namePlaceholder": "O teu nome",
+      "emailLabel": "02 Email",
+      "emailPlaceholder": "O teu email",
+      "messageLabel": "03 Mensagem",
+      "messagePlaceholder": "Como te posso ajudar?",
+      "submit": "Enviar Email",
+      "sending": "A enviar...",
+      "successMessage": "Mensagem enviada com sucesso!",
+      "invalidEmail": "Insere um endereço de email válido (ex: nome@dominio.com).",
+      "errorMessage": "Erro ao enviar mensagem. Tenta novamente.",
+      "emailSubject": "Contacto do Portfólio",
+      "replyTo": "Responder para"
+    }
+  },
+  "rights": "Todos os direitos reservados."
+}

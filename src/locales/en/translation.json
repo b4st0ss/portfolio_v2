@@ -1,0 +1,78 @@
+{
+  "nav": {
+    "home": "Home",
+    "experience": "Experience",
+    "projects": "Projects",
+    "contact": "Contact Me",
+    "downloadCV": "My CV",
+    "basedIn": "Based in Portugal",
+    "locationHover": "Aveiro"
+  },
+  "hero": {
+    "title": "Full Stack",
+    "titleBreak": "Developer",
+    "description": "With a BSc in Computer Engineering, I build robust, user-focused digital solutions through clean architecture and efficient code."
+  },
+  "tabs": {
+    "studies": "Studies",
+    "work": "Work",
+    "certificates": "Certificates"
+  },
+  "experience": {
+    "emptyMessage": "Currently open to professional internship opportunities."
+  },
+  "projects": {
+    "title": "Projects",
+    "viewMore": "View More",
+    "discover": "Discover"
+  },
+  "data": {
+    "studies": {
+      "buzio": {
+        "title": "Agrupamento de Escolas do Búzio",
+        "role": "Science and Technology",
+        "desc": "Focusing on Mathematics, Physics and Chemistry"
+      },
+      "estgoh": {
+        "title": "Universidade Politécnica de Coimbra - ESTGOH",
+        "role": "BSc in Computer Engineering",
+        "desc": "Focus on distributed systems, algorithms, database management and software engineering methodologies."
+      }
+    },
+    "certificates": {
+      "issuedBy": "Issued by Cisco"
+    },
+    "projects": {
+      "getter": {
+        "title": "GETTER",
+        "desc": "Platform for Software Requirements Gathering and Management"
+      },
+      "portfolio": {
+        "title": "Portfolio",
+        "desc": "Personal Portfolio"
+      }
+    }
+  },
+  "contact": {
+    "title": "Contact Me",
+    "descLine1": "Have an idea in mind or just want to say hi?",
+    "descLine2": "Fill out the form and send me an email directly.",
+    "closeForm": "Close form",
+    "form": {
+      "nameLabel": "01 Name",
+      "namePlaceholder": "Your name",
+      "emailLabel": "02 Email",
+      "emailPlaceholder": "Your email",
+      "messageLabel": "03 Message",
+      "messagePlaceholder": "How can I help you?",
+      "submit": "Send Email",
+      "sending": "Sending...",
+      "successMessage": "Message sent successfully!",
+      "invalidEmail": "Please enter a valid email address (e.g. name@domain.com).",
+      "errorMessage": "Error sending message. Please try again.",
+      "emailSubject": "Portfolio Contact",
+      "replyTo": "Reply to"
+    }
+  },
+  "rights": "All rights reserved."
+}
