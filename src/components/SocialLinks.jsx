@@ -4,11 +4,11 @@ const socials = [
     { name: 'LinkedIn', href: 'https://www.linkedin.com/in/diogo-bastos-3928743a7', icon: <><rect x="3" y="9" width="4" height="12" /><path d="M11 21V9h4v2a4 4 0 0 1 7 3v7h-4v-7a1.5 1.5 0 0 0-3 0v7" /><circle cx="5" cy="4" r="2" /></> },
 ];
 
-export default function SocialLinks({ className = '' }) {
+export default function SocialLinks({ className = '', compact = false }) {
     return (
-        <div className={`social-links ${className}`}>
+        <div className={`flex items-center ${compact ? 'gap-[5px]' : 'gap-2'} ${className}`}>
             {socials.map(({ name, href, icon }) => (
-                <a key={name} href={href} target="_blank" rel="noreferrer" aria-label={`Diogo Bastos no ${name} (abre numa nova janela)`}>
+                <a className={`flex shrink-0 items-center justify-center rounded-full border border-white/30 transition-colors duration-200 hover:border-white hover:bg-white hover:text-brand motion-reduce:transition-none ${compact ? 'size-[38px] at-most-600:size-11' : 'size-11'}`} key={name} href={href} target="_blank" rel="noreferrer" aria-label={`Diogo Bastos no ${name} (abre numa nova janela)`}>
                     <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">{icon}</svg>
                 </a>
             ))}

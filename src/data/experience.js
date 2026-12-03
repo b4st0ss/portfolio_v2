@@ -27,7 +27,8 @@ export const getExperience = (t) => ({
             id: 1,
             period: '2024',
             title: 'CCNA: Introduction to Networks',
-            role: t('data.certificates.issuedBy'),
+            issuer: 'Cisco',
+            category: 'Redes',
             logo: ciscoLogo,
             link: "https://drive.google.com/file/d/1MGGeU2Drmi5H72Fn7mHvAf8sFP3A8c17/view?usp=sharing"
         },
@@ -35,7 +36,8 @@ export const getExperience = (t) => ({
             id: 2,
             period: '2025',
             title: 'CCNA: Switching, Routing, and Wireless Essentials',
-            role: t('data.certificates.issuedBy'),
+            issuer: 'Cisco',
+            category: 'Redes',
             logo: ciscoLogo,
             link: "https://drive.google.com/file/d/1eCBHpgKa1Ju4TPIPx4mQDpUdZTjGsqrO/view?usp=sharing"
         },
@@ -43,7 +45,8 @@ export const getExperience = (t) => ({
             id: 3,
             period: '2026',
             title: 'Python Essentials 1',
-            role: t('data.certificates.issuedBy'),
+            issuer: 'Cisco',
+            category: 'Python',
             logo: ciscoLogo,
             link: "https://drive.google.com/file/d/1LD1iOJ_wAFTYOijkMsrcz8JMHqKw6bgc/view?usp=sharing"
         },
@@ -51,7 +54,8 @@ export const getExperience = (t) => ({
             id: 4,
             period: '2026',
             title: 'Python Essentials 2',
-            role: t('data.certificates.issuedBy'),
+            issuer: 'Cisco',
+            category: 'Python',
             logo: ciscoLogo,
             link: "https://drive.google.com/file/d/1yr-Zo74ZCxJUbkugiM8h9IwpFJ9kcja3/view?usp=sharing"
         },
@@ -59,7 +63,8 @@ export const getExperience = (t) => ({
             id: 5,
             period: '2026',
             title: 'Linux Essentials',
-            role: t('data.certificates.issuedBy'),
+            issuer: 'Cisco',
+            category: 'Linux',
             logo: ciscoLogo,
             link: "https://drive.google.com/file/d/1YxBVohl-sfAkqFqt_8nXU6FJCvwT-6cW/view?usp=sharing"
         },

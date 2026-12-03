@@ -2,9 +2,9 @@
 import { motion, AnimatePresence } from 'framer-motion';
 import {signaturePaths} from "../constants/signaturePaths.js";
 
-export default function Preloader({ isLoading }) {
+export default function Preloader({ isLoading, onExitComplete }) {
     return (
-        <AnimatePresence>
+        <AnimatePresence onExitComplete={onExitComplete}>
             {isLoading && (
                 <motion.div
                     key="preloader"
