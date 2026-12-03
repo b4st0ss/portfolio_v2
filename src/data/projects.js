@@ -35,7 +35,7 @@ export const getProjects = (t) => [
         category: 'Aplicação mobile',
         image: [],
         link: null,
-        tags: [],
+        tags: ['React Native', 'FastAPI', 'GeminiAPI'],
         inProgress: true,
     },
 ];
