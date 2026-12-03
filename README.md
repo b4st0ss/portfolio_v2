@@ -1,6 +1,6 @@
 # Diogo Bastos — Portfolio v2
 
-A React implementation of the **Portfólio white** design in Figma, styled with Tailwind CSS v4.
+An adaptation and redesign of my previous portfolio, rebuilt in React and styled with Tailwind CSS v4. The new visual identity is based on a custom layout I designed in Figma (**Portfólio white**) and brought to life with the help of Codex.
 
 ## Run locally
 
