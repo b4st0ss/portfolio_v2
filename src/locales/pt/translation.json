@@ -48,8 +48,8 @@
         "desc": "Plataforma para levantamento e gestão de requisitos de software. Um projeto que liga análise, organização de informação e desenvolvimento web."
       },
       "portfolio": {
-        "title": "Portfólio",
-        "desc": "O meu espaço na web: apresentação pessoal, projetos, formação e uma forma simples de entrar em contacto. Desenvolvido em React e publicado na Vercel."
+        "title": "Primeiro Portfólio",
+        "desc": "Foi aqui que tudo começou: o meu primeiro espaço na web, pensado para mostrar os meus projetos, a minha formação e um canal simples de contacto. Entretanto, evoluiu para o portfólio atual."
       },
       "nando": {
         "title": "NandoApp",
